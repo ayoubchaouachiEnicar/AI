@@ -1,0 +1,112 @@
+[
+  {
+    "image": "test_321_aligned.jpg",
+    "true_label": 7,
+    "true_emotion": "Fearfully Surprised",
+    "predicted_label": 7,
+    "predicted_emotion": "Fearfully Surprised",
+    "correct": true,
+    "caption": "a young boy with blue eyes looking up at the camera",
+    "rule_based_cues": "Both fear and surprise can widen the eyes and raise the eyebrows; fear usually adds stronger muscle tension around the eyes and mouth.",
+    "explanation": "Caption: a young boy with blue eyes looking up at the camera. Typical cues for Fearfully Surprised: Both fear and surprise can widen the eyes and raise the eyebrows; fear usually adds stronger muscle tension around the eyes and mouth."
+  },
+  {
+    "image": "test_762_aligned.jpg",
+    "true_label": 10,
+    "true_emotion": "Disgustedly Surprised",
+    "predicted_label": 10,
+    "predicted_emotion": "Disgustedly Surprised",
+    "correct": true,
+    "caption": "a woman with blonde hair and a white shirt",
+    "rule_based_cues": "Surprise may show as raised brows and widened eyes, while disgust can add a nose wrinkle, raised upper lip, or a pulling-back of the mouth.",
+    "explanation": "Caption: a woman with blonde hair and a white shirt. Typical cues for Disgustedly Surprised: Surprise may show as raised brows and widened eyes, while disgust can add a nose wrinkle, raised upper lip, or a pulling-back of the mouth."
+  },
+  {
+    "image": "test_143_aligned.jpg",
+    "true_label": 1,
+    "true_emotion": "Happily Disgusted",
+    "predicted_label": 4,
+    "predicted_emotion": "Sadly Surprised",
+    "correct": false,
+    "caption": "a close up of a dog wearing sunglasses",
+    "rule_based_cues": "Surprise often appears with raised brows and widened eyes, but sadness can show through as softened eyelids and downturned mouth corners.",
+    "explanation": "Caption: a close up of a dog wearing sunglasses. Typical cues for Sadly Surprised: Surprise often appears with raised brows and widened eyes, but sadness can show through as softened eyelids and downturned mouth corners."
+  },
+  {
+    "image": "test_509_aligned.jpg",
+    "true_label": 7,
+    "true_emotion": "Fearfully Surprised",
+    "predicted_label": 7,
+    "predicted_emotion": "Fearfully Surprised",
+    "correct": true,
+    "caption": "a young girl with dark hair and brown eyes",
+    "rule_based_cues": "Both fear and surprise can widen the eyes and raise the eyebrows; fear usually adds stronger muscle tension around the eyes and mouth.",
+    "explanation": "Caption: a young girl with dark hair and brown eyes. Typical cues for Fearfully Surprised: Both fear and surprise can widen the eyes and raise the eyebrows; fear usually adds stronger muscle tension around the eyes and mouth."
+  },
+  {
+    "image": "test_549_aligned.jpg",
+    "true_label": 5,
+    "true_emotion": "Sadly Disgusted",
+    "predicted_label": 9,
+    "predicted_emotion": "Angrily Disgusted",
+    "correct": false,
+    "caption": "a man in a suit and tie is staring at the camera",
+    "rule_based_cues": "Anger often appears as lowered, knitted brows and a tight jaw, while disgust commonly adds a wrinkled nose and raised upper lip.",
+    "explanation": "Caption: a man in a suit and tie is staring at the camera. Typical cues for Angrily Disgusted: Anger often appears as lowered, knitted brows and a tight jaw, while disgust commonly adds a wrinkled nose and raised upper lip."
+  },
+  {
+    "image": "test_084_aligned.jpg",
+    "true_label": 0,
+    "true_emotion": "Happily Surprised",
+    "predicted_label": 4,
+    "predicted_emotion": "Sadly Surprised",
+    "correct": false,
+    "caption": "a woman in a hat and dress posing for the camera",
+    "rule_based_cues": "Surprise often appears with raised brows and widened eyes, but sadness can show through as softened eyelids and downturned mouth corners.",
+    "explanation": "Caption: a woman in a hat and dress posing for the camera. Typical cues for Sadly Surprised: Surprise often appears with raised brows and widened eyes, but sadness can show through as softened eyelids and downturned mouth corners."
+  },
+  {
+    "image": "test_458_aligned.jpg",
+    "true_label": 7,
+    "true_emotion": "Fearfully Surprised",
+    "predicted_label": 0,
+    "predicted_emotion": "Happily Surprised",
+    "correct": false,
+    "caption": "a black and white photo of a woman with glasses",
+    "rule_based_cues": "Eyebrows are typically raised and the eyes look widened (surprise), while the mouth may open slightly or form a small smile (happiness).",
+    "explanation": "Caption: a black and white photo of a woman with glasses. Typical cues for Happily Surprised: Eyebrows are typically raised and the eyes look widened (surprise), while the mouth may open slightly or form a small smile (happiness)."
+  },
+  {
+    "image": "test_676_aligned.jpg",
+    "true_label": 0,
+    "true_emotion": "Happily Surprised",
+    "predicted_label": 8,
+    "predicted_emotion": "Angrily Surprised",
+    "correct": false,
+    "caption": "a woman with long hair",
+    "rule_based_cues": "Surprise can lift the eyebrows and open the eyes, while anger typically adds a brow furrow and a tightened mouth or jaw tension.",
+    "explanation": "Caption: a woman with long hair. Typical cues for Angrily Surprised: Surprise can lift the eyebrows and open the eyes, while anger typically adds a brow furrow and a tightened mouth or jaw tension."
+  },
+  {
+    "image": "test_534_aligned.jpg",
+    "true_label": 5,
+    "true_emotion": "Sadly Disgusted",
+    "predicted_label": 3,
+    "predicted_emotion": "Sadly Angry",
+    "correct": false,
+    "caption": "a woman with long blonde hair and a black shirt",
+    "rule_based_cues": "Anger commonly shows as lowered, drawn-together eyebrows and tightened lips, while sadness can add drooping mouth corners and a heavier, downcast look.",
+    "explanation": "Caption: a woman with long blonde hair and a black shirt. Typical cues for Sadly Angry: Anger commonly shows as lowered, drawn-together eyebrows and tightened lips, while sadness can add drooping mouth corners and a heavier, downcast look."
+  },
+  {
+    "image": "test_056_aligned.jpg",
+    "true_label": 3,
+    "true_emotion": "Sadly Angry",
+    "predicted_label": 1,
+    "predicted_emotion": "Happily Disgusted",
+    "correct": false,
+    "caption": "a black and white photo of a man with his eyes closed",
+    "rule_based_cues": "You often see a hint of a smile or lifted mouth corners (happiness) mixed with a wrinkled nose or raised upper lip (disgust).",
+    "explanation": "Caption: a black and white photo of a man with his eyes closed. Typical cues for Happily Disgusted: You often see a hint of a smile or lifted mouth corners (happiness) mixed with a wrinkled nose or raised upper lip (disgust)."
+  }
+]
